@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Perfil de Sofía Carmona Azcárate</title>
+	<style>
+		:root {
+			color-scheme: dark;
+			--accent: #9bd5b5;
+			--ink: #edf2ee;
+			--muted: #b4c0b9;
+			--surface: #171d1b;
+			--soft: #202a26;
+			--line: #34413b;
+		}
+		* { box-sizing: border-box; }
+		body {
+			margin: 0;
+			padding: clamp(14px, 4vw, 40px) 16px;
+			color: var(--ink);
+			background:
+				radial-gradient(ellipse at 15% 5%, #263c32 0, transparent 38%),
+				linear-gradient(135deg, #101614, #171d1b 55%, #20231e);
+			font: 16px/1.7 "Segoe UI", Arial, sans-serif;
+		}
+		.card {
+			width: min(100%, 900px);
+			margin: auto;
+			overflow: hidden;
+			background: var(--surface);
+			border-radius: 20px;
+			border: 1px solid #ffffff12;
+			box-shadow: 0 24px 70px #00000055;
+		}
+		header {
+			display: grid;
+			grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+			align-items: center;
+			gap: clamp(20px, 4vw, 32px);
+			padding: clamp(24px, 5vw, 40px);
+			background: var(--soft);
+		}
+		.photo-placeholder {
+			display: grid;
+			place-items: center;
+			overflow: hidden;
+			border: 1px solid #496052;
+			border-radius: 16px;
+			background: #18211d;
+			text-align: center;
+		}
+		.photo-placeholder > div { width: 100%; }
+		.photo-placeholder img {
+			display: block;
+			width: 100%;
+			aspect-ratio: 11 / 12;
+			object-fit: cover;
+		}
+		.photo-placeholder span { display: none; }
+		.eyebrow {
+			margin: 0 0 8px;
+			color: var(--accent);
+			font-size: 13px;
+			font-weight: 700;
+			letter-spacing: .14em;
+			text-transform: uppercase;
+		}
+		h1 { margin: 0; font-size: clamp(30px, 5vw, 48px); line-height: 1.15; }
+		.intro { color: var(--muted); font-size: 18px; }
+		main { padding: 10px clamp(24px, 5vw, 40px) 30px; }
+		section { padding: 24px 0; border-bottom: 1px solid var(--line); }
+		h2 { margin: 0 0 10px; color: var(--accent); font-size: 23px; }
+		p { margin: 0 0 10px; }
+		p:last-child { margin-bottom: 0; }
+		footer { padding: 26px clamp(24px, 5vw, 40px) 32px; background: #202a26; }
+		footer a { color: var(--accent); font-weight: 600; overflow-wrap: anywhere; }
+		footer a:hover { color: #c1e8d1; }
+		@media (max-width: 680px) {
+			body { padding: 12px 10px; }
+			header { grid-template-columns: 1fr; gap: 22px; padding: 26px 22px; text-align: center; }
+			.photo-placeholder { width: min(220px, 100%); justify-self: center; }
+			main { padding: 8px 24px 24px; }
+			footer { padding: 24px; }
+		}
+	</style>
+</head>
+<body>
+	<article class="card">
+		<header>
+			<div class="photo-placeholder" role="img" aria-label="Foto de perfil">
+				<div><span aria-hidden="true">＋</span> <img src="fotoperfil.jpeg" alt="Foto de perfil"></div>
+			</div>
+			<div>
+				<p class="eyebrow">Mi perfil personal</p>
+				<h1>Sofía Carmona Azcárate</h1>
+				<p class="intro">Una estudiante con metas, sueños y muchas ganas de aprender.</p> </div>
+		</header>
+
+		<main>
+			<section>
+				<h2>Perfil estudiantil</h2>
+				<p>Me llamo Sofía, tengo 16 años y curso el grado 11. Estoy a pocos días de mi graduación, una etapa muy especial que marca el comienzo de nuevos retos.</p>
+				<p>Soy una persona con metas y sueños, súper agradable, responsable y perseverante. Me gusta compartir con los demás, aprender cosas nuevas y esforzarme para alcanzar lo que me propongo.</p>
+			</section>
+
+			<section>
+				<h2>Mis aspiraciones educativas</h2>
+				<p>El próximo año voy a estudiar Zootecnia. Esta profesión se enfoca en el cuidado, la cría y el bienestar de los animales, además de promover su manejo responsable y contribuir al desarrollo sostenible del campo. es una carrera que me apasiona y en la que quiero destacar.</p>
+			</section>
+
+			<section>
+				<h2>Mis intereses</h2>
+				<p>Me interesan la inteligencia artificial y la programación, porque permiten explorar nuevas ideas, crear soluciones y conocer más sobre la tecnología.</p>
+				<p>En lo personal, me gustaría enfocarme en algún deporte, descubrir cuál disfruto más y dedicar tiempo a practicarlo y superarme.</p>
+			</section>
+		</main>
+
+		<footer>
+			<h2>Medio de comunicación</h2>
+			<p>Correo: <a href="mailto:sofiaazcarate13@gmail.com">sofiaazcarate13@gmail.com</a></p>
+		</footer>
+	</article>
+</body>
+</html>
